@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Egypt Of Ra</string>
+    <string name="app_title">EGYPT OF RA</string>
+
+    <string name="splash_tagline">TURN THE CHAMBERS. FIND THE LIGHT.</string>
+    <string name="loading">LOADING...</string>
+    <string name="disclaimer">18+ VISUAL STYLE ONLY - VIRTUAL REWARDS, NO REAL MONEY</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="back">BACK</string>
+    <string name="next">NEXT</string>
+    <string name="done">DONE</string>
+    <string name="cancel">CANCEL</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="levels">LEVELS</string>
+    <string name="collection">COLLECTION</string>
+    <string name="missions">MISSIONS</string>
+    <string name="settings">SETTINGS</string>
+    <string name="reset">RESET</string>
+    <string name="open_gate">GO</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="claim">CLAIM</string>
+
+    <string name="menu_tagline">ROTATE THE RUIN - MATCH THE SEALS</string>
+    <string name="menu_no_progress">NO EXPEDITION YET - OPEN THE FIRST GATE</string>
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_stages">STAGES</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_chambers">CHAMBERS</string>
+    <string name="stat_shards">SHARDS</string>
+
+    <string name="stage_label">STAGE %1$d</string>
+    <string name="move_seals_label">MOVE SEALS %1$d</string>
+    <string name="score_label">SCORE %1$s</string>
+    <string name="attune_label">ATTUNE %1$d</string>
+    <string name="hint_tap_rotate">TAP A CHAMBER TO ROTATE IT</string>
+    <string name="hint_route_open">ROUTE OPEN - ENTER THE GATE</string>
+    <string name="banner_blessing">SUN BLESSING x%1$d</string>
+    <string name="banner_shift">THE RUIN SHIFTS</string>
+    <string name="banner_gate">THE GATE ANSWERS</string>
+
+    <string name="pause_title">TEMPLE HELD</string>
+    <string name="pause_body">The sand waits while the chambers rest.</string>
+    <string name="reset_stage_body">Return every chamber to its carved start for three Move Seals?</string>
+
+    <string name="outcome_gate_opened">GATE OPENED</string>
+    <string name="outcome_sand_took">THE SAND TOOK IT</string>
+    <string name="outcome_collapsed">CHAMBER COLLAPSED</string>
+    <string name="relic_recovered">RELIC RECOVERED - ADDED TO COLLECTION</string>
+    <string name="relics_counter">RELICS %1$s</string>
+    <string name="mission_line">MISSION: %1$s - %2$s</string>
+
+    <string name="level_map_title">LEVEL MAP</string>
+    <string name="attune_owned">ATTUNE CHARGES %1$d OF %2$d</string>
+    <string name="buy_attune">BUY ATTUNE - %1$d</string>
+    <string name="attune_maxed">ATTUNE CHARGES AT THE CAP</string>
+    <string name="not_enough_coins">NOT ENOUGH SCARAB COINS</string>
+
+    <string name="collection_empty">NOTHING UNEARTHED YET - CHARGE A RELIC CHAMBER TO CLAIM IT</string>
+    <string name="relic_unknown">UNKNOWN</string>
+    <string name="relic_locked_mark">?</string>
+
+    <string name="missions_empty">NO OBJECTIVES CARVED YET - OPEN A GATE TO RAISE THEM</string>
+    <string name="mission_claimed">CLAIMED ✓</string>
+    <string name="mission_ready">READY TO CLAIM</string>
+    <string name="mission_locked">IN PROGRESS</string>
+    <string name="mission_reward">REWARD %1$s</string>
+
+    <string name="option_rotation">ROTATION DIRECTION</string>
+    <string name="rotation_clockwise">CLOCKWISE</string>
+    <string name="rotation_counter">COUNTER</string>
+    <string name="option_hints">HINT MARKERS</string>
+    <string name="option_hints_caption">SHOW EVERY CLASHING JUNCTION</string>
+    <string name="option_reduced_motion">REDUCED MOTION</string>
+    <string name="option_reduced_motion_caption">SHORT CROSS-FADES INSTEAD OF SLIDES</string>
+    <string name="option_confirm">CONFIRM ACTIONS</string>
+    <string name="option_confirm_caption">ASK BEFORE RESET</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+    <string name="reset_progress_body">Wipe every star, relic, objective and scarab coin?</string>
+    <string name="progress_wiped">THE RECORD IS DUST AGAIN</string>
+
+    <string name="seal_ankh">ANKH SEAL</string>
+    <string name="seal_scarab">SCARAB SEAL</string>
+    <string name="seal_eye">EYE OF RA SEAL</string>
+    <string name="seal_feather">FEATHER OF MAAT SEAL</string>
+    <string name="seal_sun">SUN DISC SEAL</string>
+
+    <string name="state_charged">Charged chamber</string>
+    <string name="state_dormant">Dormant chamber</string>
+    <string name="state_obsidian">Obsidian block</string>
+    <string name="state_locked">Locked</string>
+    <string name="state_open">Open</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="cd_logo">Ra sun disc emblem</string>
+    <string name="cd_scarab_coin">Scarab coins</string>
+    <string name="cd_home">Return to menu</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_cracks_left">%1$d cracks left</string>
+    <string name="cd_sand_left">SAND %1$d S</string>
+
+    <string-array name="relic_names">
+        <item>SCARAB OF DAWN</item>
+        <item>FEATHER OF MAAT</item>
+        <item>EYE OF THE SHAFT</item>
+        <item>SUN DISC OF NOON</item>
+        <item>ANKH OF THE FLOOD</item>
+        <item>BEETLE OF THE DUNES</item>
+        <item>LENS OF THE PRIEST</item>
+        <item>PLUME OF JUDGEMENT</item>
+        <item>DISC OF THE LONG DUSK</item>
+        <item>ANKH OF STILL WATER</item>
+        <item>EYE OF THE DEEP VAULT</item>
+        <item>CROWN OF THE LAST RAY</item>
+    </string-array>
+
+    <string-array name="mission_titles">
+        <item>CHARGE 40 CHAMBERS</item>
+        <item>CLEAR A STAGE WITHOUT A CRACK</item>
+        <item>RECOVER 3 RELICS</item>
+        <item>OPEN 5 RA GATES</item>
+        <item>TRIGGER 6 SUN BLESSINGS</item>
+        <item>BANK 30 SPARE MOVE SEALS</item>
+        <item>REACH STAGE 6</item>
+    </string-array>
+
+    <string-array name="tutorial_titles">
+        <item>TURN THE CHAMBER</item>
+        <item>MATCH THE SEALS</item>
+        <item>THE EYE PASSES ALL</item>
+        <item>BEWARE THE OBSIDIAN</item>
+    </string-array>
+
+    <string-array name="tutorial_bodies">
+        <item>TAP A CHAMBER TO ROTATE IT 90 DEGREES. EACH TAP COSTS ONE MOVE SEAL.</item>
+        <item>LIGHT CROSSES BETWEEN TWO CHAMBERS ONLY IF THEIR SEALS MATCH.</item>
+        <item>THE EYE OF RA MATCHES EVERY SEAL. USE ATTUNE TO CARVE ONE YOURSELF.</item>
+        <item>OBSIDIAN CANNOT TURN. STRIKE IT THREE TIMES AND THE CHAMBER COLLAPSES.</item>
+    </string-array>
+</resources>
